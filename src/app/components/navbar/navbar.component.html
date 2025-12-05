@@ -1,0 +1,44 @@
+<header>
+  <nav class="navbar">
+    <div class="brand">RT|Developer</div>
+
+    <div class="menu-icon" [class.active]="isMenuOpen" (click)="toggleMenu()">
+      <span class="bar bar1"></span>
+      <span class="bar bar2"></span>
+      <span class="bar bar3"></span>
+    </div>
+
+    <div class="nav-overlay" [class.active]="isMenuOpen" (click)="closeMenu()"></div>
+
+    <!-- <ul class="nav-links" [class.active]="isMenuOpen">
+      <li><a routerLink="/home" (click)="closeMenu()">Home</a></li>
+      <li><a routerLink="/about" (click)="closeMenu()">About</a></li>
+      <li><a routerLink="/skills" (click)="closeMenu()">Skills</a></li>
+      <li><a routerLink="/projects" (click)="closeMenu()">Projects</a></li>
+      <li><a routerLink="/contact" (click)="closeMenu()">Contact</a></li>
+    </ul> -->
+    <ul class="nav-links" [class.active]="isMenuOpen">
+
+    <!-- <div class="sidebar-header">
+      <div class="avatar">RT</div>
+      <div class="username">RT Developer</div>
+    </div> -->
+
+    <div class="separator"></div>
+
+    <!-- <li><a routerLink="/home" (click)="closeMenu()"><i class="fa-solid fa-house"></i> Home</a></li>
+    <li><a routerLink="/about" (click)="closeMenu()"><i class="fa-solid fa-user"></i> About</a></li>
+    <li><a routerLink="/skills" (click)="closeMenu()"><i class="fa-solid fa-code"></i> Skills</a></li>
+    <li><a routerLink="/projects" (click)="closeMenu()"><i class="fa-solid fa-diagram-project"></i> Projects</a></li>
+    <li><a routerLink="/contact" (click)="closeMenu()"><i class="fa-solid fa-envelope"></i> Contact</a></li> -->
+
+<li><a (click)="selectSection('home')"><i class="fa-solid fa-house"></i> Home</a></li>
+<li><a (click)="selectSection('about')"><i class="fa-solid fa-user"></i> About</a></li>
+<!-- <li><a (click)="selectSection('skills')"><i class="fa-solid fa-code"></i> Skills</a></li> -->
+<!-- <li><a (click)="selectSection('projects')"><i class="fa-solid fa-diagram-project"></i> Projects</a></li> -->
+<li><a (click)="selectSection('contact')"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+
+</ul>
+
+  </nav>
+</header>
